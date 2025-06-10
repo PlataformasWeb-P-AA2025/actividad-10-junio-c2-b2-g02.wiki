@@ -72,6 +72,11 @@ El archivo `hello.py` es un ejemplo clásico de cómo usar CGI para generar cont
 
 Este script en particular muestra una página que da la bienvenida a un usuario anónimo o personalizado, dependiendo del parámetro recibido desde el formulario.
 
+# Capturas de pantalla
+
+![Correcto funcionamiento de hello.py](https://github.com/PlataformasWeb-P-AA2025/actividad-10-junio-c2-b2-g02/blob/main/funciona-cgi.png?raw=true)
+
+
 # Bibliografía:
 Holovaty, A., & Kaplan-Moss, J. (2009). Django, la guía definitiva (S. García M., Comp.; versión 1.8.0, act. 13 de enero de 2015) [Traducción y adaptación libre de la comunidad Django en español]. https://github.com/saulgm/djangobook.com
 
